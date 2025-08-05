@@ -1,0 +1,3 @@
+# MyRevolutionIdleMacros / 003_infinity_challenge_time_reduction_after_eternity_challenge
+
+エタニティチャレンジ解放後はブレイクインフィニティが自動化できるので活用。
